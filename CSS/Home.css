@@ -1,0 +1,55 @@
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    margin-top:50px;
+
+}
+
+.card{
+
+    width:300px;
+
+    background:white;
+
+    color:#333;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-decoration:none;
+
+    transition:.4s;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.icon{
+
+    font-size:65px;
+
+}
+
+.card h2{
+
+    margin:20px 0;
+
+}
+
+.card p{
+
+    color:#666;
+
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Speech To Text</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/stt.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="index.html" class="backBtn">🏠 Home</a>
+
+<h1>🎤 Speech to Text</h1>
+
+<select id="language">
+    <option value="en-US">English</option>
+    <option value="hi-IN">Hindi</option>
+</select>
+
+<div class="mic">
+
+<button id="start">🎙 Start Recording</button>
+
+<button id="stop">⏹ Stop</button>
+
+</div>
+
+<textarea
+id="output"
+placeholder="Your speech will appear here..."
+></textarea>
+
+<div class="buttons">
+
+<button id="copy">📋 Copy</button>
+
+<button id="clear">🗑 Clear</button>
+
+<button id="download">💾 Download</button>
+
+</div>
+
+</div>
+
+<script src="js/stt.js"></script>
+
+</body>
+
+</html>
